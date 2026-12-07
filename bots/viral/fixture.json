@@ -1,0 +1,3 @@
+{
+  "body_markdown": "## Standout posts\n\n**Example item (fixture)** — This sample entry exists so the layout can be checked without an API key. On a live run, each post listed here carries the author's handle, the view count and the follower count exactly as they appear in the Grok Live Search response — metrics are never invented, rounded up or estimated, and a post whose metrics are not shown in the response is omitted. The views-to-followers ratio is computed only from those two stated numbers, and every post carries its link."
+}
