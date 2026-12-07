@@ -1,0 +1,3 @@
+{
+  "body_markdown": "## Active incidents\n\n**Example item (fixture) — Provider X, Region Y (status: monitoring)** — This sample entry exists so the outage-alert layout can be checked without an API key. On a live run, Grok Live Search replaces this with real incidents found on official status pages and X, each with its source link, status and start time as stated by the source.\n\n## Operator note\n\nOn a live run, this line summarises what a data-center operator should watch next, based only on the sourced items above."
+}
